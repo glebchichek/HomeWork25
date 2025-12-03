@@ -47,4 +47,5 @@ int main()
     DynamicArray plus10 = +a;
     cout << "Unary + (add 10 elements):\n";
     plus10.Output();
+
 }
